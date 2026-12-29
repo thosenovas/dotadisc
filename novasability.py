@@ -1,11 +1,9 @@
-import discord
+import discord, os
 from discord.ext import commands
-
 intents = discord.Intents.default()
 intents.guilds = True
 intents.members = True
 intents.message_content = True  # required to read messages
-
 bot = commands.Bot(command_prefix="!", intents=intents)
 
 heroes = [
@@ -24,7 +22,7 @@ heroes = [
     "chaos knight", "lifestealer", "medusa", "weaver", "tinker", "void spirit", "broodmother",
     "nature's prophet", "night stalker", "phoenix", "windranger", "outworld destroyer",
     "necrophos", "spectre", "enchantress", "bane", "lion", "kez", "crystal maiden", "sven",
-    "shadow fiend", "lycan", "lone druid", "ogre magi", "riki"]
+    "shadow fiend", "lycan", "lone druid", "ogre magi", "riki", "largo", "bex & bogg"]
 
 @bot.command(name="say")
 async def say(ctx, *, message: str):
